@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the repository."
+title: "CAIS: Cross-disciplinary scientific discovery research"
+authors:
+  - family-names: Heiman
+    given-names: Thomas
+repository-code: "https://github.com/theiman112860/CAIS"
+type: software
